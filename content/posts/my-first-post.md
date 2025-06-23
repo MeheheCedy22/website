@@ -8,8 +8,6 @@ tags:
   - untagged
 ---
 
-# Introduction
-
-Static websites are insanely fast!
+Cuz static websites are insanely fast!
 
 The end.
