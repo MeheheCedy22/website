@@ -9,5 +9,3 @@ tags:
 ---
 
 Cuz static websites are insanely fast!
-
-The end.
