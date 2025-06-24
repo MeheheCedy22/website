@@ -1,0 +1,5 @@
+# ignore all logs
+.vscode/
+public/
+resources/
+*.log
