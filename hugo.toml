@@ -62,7 +62,7 @@ disableHugoGeneratorInject = false
 
   # Metadata mostly used in document's head
   # 
-  description = "Nice theme for homepages and blogs"
+  description = "Personal blog of Marek Čederle"
   keywords = ""
   images = [""]
 
@@ -125,7 +125,7 @@ disableHugoGeneratorInject = false
   # If you want, you can easily override the default footer with your own content. 
   #
   [params.footer]
-    trademark = 2025
+    trademark = 2026
     rss = true
     copyright = true
     author = true
@@ -231,10 +231,6 @@ disableHugoGeneratorInject = false
   [[params.social]]
     name = "github"
     url  = "https://github.cederle.com/"
-
-#   [[params.social]]
-#     name = "linkedin"
-    # url  = "https://www.linkedin.com/"
 
 [languages]
   [languages.en]
