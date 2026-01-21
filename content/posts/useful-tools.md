@@ -1,6 +1,6 @@
 ---
 title: "Useful (and cool) software that I use"
-date: 2026-01-22T23:18:00+01:00
+date: 2026-01-21T23:18:00+01:00
 draft: false
 toc: true
 images:
