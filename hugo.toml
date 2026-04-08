@@ -227,9 +227,7 @@ disableHugoGeneratorInject = false
   [[params.social]]
     name = "email"
     url  = "mailto:marek@cederle.com"
-  [[params.social]]
-    name = "pgp"
-    path = "assets/key/2C7524E3E000BAF89C69872C7E5B2D9A2B734E3D.asc" 
+
   [[params.social]]
     name = "github"
     url  = "https://github.cederle.com/"
