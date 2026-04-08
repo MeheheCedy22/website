@@ -230,7 +230,7 @@ disableHugoGeneratorInject = false
   
   [[params.social]]
     name = "pgp"
-    url  = "/key/public.asc"
+    url  = "/key/public.txt"
 
   [[params.social]]
     name = "github"

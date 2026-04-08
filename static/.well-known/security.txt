@@ -1,0 +1,5 @@
+Contact: mailto:marek@cederle.com
+Encryption: https://blog.cederle.com/key/public.txt
+Preferred-Languages: en
+Canonical: https://blog.cederle.com/.well-known/security.txt
+Expires: 2028-01-01T00:00:00Z

@@ -1,6 +1,4 @@
 -----BEGIN PGP PUBLIC KEY BLOCK-----
-Comment: 2C75 24E3 E000 BAF8 9C69  872C 7E5B 2D9A 2B73 4E3D
-Comment: Marek Čederle <marek@cederle.com>
 
 xjMEadazchYJKwYBBAHaRw8BAQdAtaN0SWBTZqAgPTAkfmlYknyzJygqhcBA0dVe
 bxgsEafNIk1hcmVrIMSMZWRlcmxlIDxtYXJla0BjZWRlcmxlLmNvbT7CiQQTFggA
