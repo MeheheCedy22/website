@@ -229,7 +229,7 @@ disableHugoGeneratorInject = false
     url  = "mailto:marek@cederle.com"
   
   [[params.social]]
-    name = "keybase"
+    name = "pgp"
     url  = "/key/public.asc"
 
   [[params.social]]
