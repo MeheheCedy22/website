@@ -1,4 +1,4 @@
-baseURL = "https://blog.cederle.com/"
+baseURL = "https://cederle.com/"
 languageCode = "en-us"
 title = "Marek Čederle"
 theme = "hello-friend-ng"

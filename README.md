@@ -1,4 +1,4 @@
-# [blog.cederle.com](https://blog.cederle.com)
+# [cederle.com](https://cederle.com)
 
 ## About
 
