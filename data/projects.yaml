@@ -1,0 +1,18 @@
+# Projects shown on /projects/, in this order.
+# image: files static/img/projects/<image>-light.webp and <image>-dark.webp
+- name: memento-redact
+  description: >-
+    Redacts logs, configs and command output before you paste them into an LLM,
+    then puts the real values back into its answer. Self-hosted: your text never
+    leaves your machine.
+  image: memento-redact
+  image_alt: "memento-redact: original text on the left, the same text with placeholders such as [HOST_1] and [IP_1] on the right"
+  stack: [Go, TypeScript, Docker]
+  status: active
+  links:
+    - name: live demo
+      url: https://redact.cederle.com/
+    - name: source
+      url: https://github.com/MeheheCedy22/memento-redact
+    - name: docs
+      url: https://github.com/MeheheCedy22/memento-redact/tree/main/docs

@@ -1,0 +1,82 @@
+/* Projects page (layouts/projects/list.html). Colors follow the theme's $light-* / $dark-* variables. */
+:root {
+  --pj-card: #f7f7f7;
+  --pj-border: #dcdcdc;
+  --pj-tag: #eaeaea;
+  --pj-strong: #000;
+  --pj-muted: #999;
+  --pj-accent: #fe5186; /* the logo cursor */
+  --pj-ok: #1a7f37;
+}
+[data-theme=dark] {
+  --pj-card: #2a2b2d;
+  --pj-border: #4e4e57;
+  --pj-tag: #3b3d42;
+  --pj-strong: #fff;
+  --pj-muted: #b3b3bd;
+  --pj-ok: #3fb950;
+}
+
+.projects-lead { color: var(--pj-muted); margin-bottom: 28px; }
+
+.project-card {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 22px;
+  padding: 18px;
+  margin-bottom: 24px;
+  border: 1px solid var(--pj-border);
+  border-radius: 8px;
+  background: var(--pj-card);
+}
+@media (max-width: 684px) {
+  .project-card { grid-template-columns: minmax(0, 1fr); }
+}
+
+.project-shot img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--pj-border);
+  border-radius: 5px;
+}
+.project-shot img.project-shot--dark,
+[data-theme=dark] .project-shot img.project-shot--light { display: none; }
+[data-theme=dark] .project-shot img.project-shot--dark { display: block; }
+
+.project-name {
+  margin: 0;
+  font: bold 1.25rem monospace, monospace;
+  color: var(--pj-strong);
+}
+.project-body p { margin: 8px 0 12px; }
+
+.project-meta, .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.project-meta { margin-bottom: 14px; }
+
+.project-tag {
+  font: 0.75rem monospace, monospace;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--pj-tag);
+}
+.project-status { font: 0.75rem monospace, monospace; color: var(--pj-ok); }
+.project-status::before { content: "● "; }
+
+.project-links { gap: 8px; }
+.project-link {
+  font: 500 0.8rem monospace, monospace;
+  padding: 2px 8px;
+  border: 1px solid var(--pj-border);
+  border-radius: 4px;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--pj-strong);
+}
+.project-link::before { content: "↗ "; color: var(--pj-accent); }
+.project-link:hover,
+.project-link:focus-visible { border-color: var(--pj-accent); color: var(--pj-accent); }

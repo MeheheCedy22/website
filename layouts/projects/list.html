@@ -1,0 +1,29 @@
+{{ define "main" }}
+    <main class="posts">
+        <h1>{{ .Title }}</h1>
+
+        {{ with .Content }}<div class="projects-lead">{{ . }}</div>{{ end }}
+
+        {{ range $p := site.Data.projects }}
+            <article class="project-card">
+                {{ with .image }}
+                    <div class="project-shot">
+                        <img class="project-shot--light" src="{{ printf "img/projects/%s-light.webp" . | relURL }}" alt="{{ $p.image_alt }}" loading="lazy">
+                        <img class="project-shot--dark" src="{{ printf "img/projects/%s-dark.webp" . | relURL }}" alt="{{ $p.image_alt }}" loading="lazy">
+                    </div>
+                {{ end }}
+                <div class="project-body">
+                    <h2 class="project-name">{{ .name }}</h2>
+                    <p>{{ .description }}</p>
+                    <div class="project-meta">
+                        {{ range .stack }}<span class="project-tag">{{ . }}</span>{{ end }}
+                        {{ with .status }}<span class="project-status">{{ . }}</span>{{ end }}
+                    </div>
+                    <div class="project-links">
+                        {{ range .links }}<a class="project-link" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}
+                    </div>
+                </div>
+            </article>
+        {{ end }}
+    </main>
+{{ end }}
