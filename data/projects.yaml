@@ -16,3 +16,16 @@
       url: https://github.com/MeheheCedy22/memento-redact
     - name: docs
       url: https://github.com/MeheheCedy22/memento-redact/tree/main/docs
+- name: repo-manager
+  description: >-
+    Fetches, pulls, pushes and checks many local git repositories at once, from
+    one Bash script. Works with any git host over plain git. Pulls are fast-forward
+    only, and repos that have diverged or have uncommitted changes are reported
+    and skipped, never touched.
+  image: repo-manager
+  image_alt: "repo-manager sync output: per-repo lines showing fast-forwarded and pushed branches, plus diverged and dirty repos that were skipped"
+  stack: [Bash, Git, jq]
+  status: active
+  links:
+    - name: source
+      url: https://github.com/MeheheCedy22/repo-manager
