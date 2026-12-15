@@ -139,7 +139,7 @@ disableHugoGeneratorInject = false
   # Colors for favicons
   #
   [params.favicon.color]
-    mask = "#1b1c1d"
+    mask = "#3fb950"
     msapplication = "#1b1c1d"
     theme = "#1b1c1d"
 
