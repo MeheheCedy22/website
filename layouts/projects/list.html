@@ -4,7 +4,7 @@
 
         {{ with .Content }}<div class="projects-lead">{{ . }}</div>{{ end }}
 
-        {{ range $p := site.Data.projects }}
+        {{ range $p := hugo.Data.projects }}
             <article class="project-card">
                 {{ with .image }}
                     <div class="project-shot">
